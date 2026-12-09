@@ -8,7 +8,7 @@ GIF Battles is a multiplayer party game: players answer a prompt with a GIF, a c
 
 ## Development base
 
-`main`. Branch from it and open PRs into it. CI (`.github/workflows/ci.yml`) runs `npm ci`, installs Playwright Chromium and runs `npm test` on Node 22 for every push and PR.
+`main`. Branch from it and open PRs into it. CI (`.github/workflows/ci.yml`) runs `npm ci`, installs Playwright Chromium and runs `npm test` on Node 22 for every push and PR. The runner is pinned to `ubuntu-24.04` because the installed Playwright version does not support newer Ubuntu images; keep the pin until Playwright is upgraded.
 
 ## Setup
 
